@@ -153,6 +153,7 @@ workspace $ws10 output $monitor_left
 
 # app to workspace
 assign [class="discord"] $ws5
+assign [class="^PracainfoTest$"] $ws6
 for_window [class="jetbrains-idea"] move to workspace $ws2
 for_window [class="Spotify"] move to workspace $ws5
 for_window [class="Coolercontrol"] move to workspace $ws7
